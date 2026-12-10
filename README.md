@@ -72,17 +72,31 @@ buildscript {
 ## Usage
 
 ### Import
+
+<details open>
+<summary><b>Java</b></summary>
+
 ````java
 import tw.com.ecpay.paymentgatewaykit.manager.*
 ````
+
+</details>
+
 
 * ### Initialize
 
 初始化SDK, 帶入Activity與環境參數
 
-````
+<details open>
+<summary><b>Java</b></summary>
+
+````java
 PaymentkitManager.initialize(mActivity, serverType);
 ````
+
+</details>
+
+
 #### 環境參數
 ````
 SDK 涵蓋以下環境

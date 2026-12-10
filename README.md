@@ -2,6 +2,7 @@
 ## https://member.ecpay.com.tw/MemberReg/MerchantRegister
 
 # 站內付2.0_Android版
+
 [![Maven Central](https://img.shields.io/maven-central/v/tw.com.ecpay/ECPayPaymentGatewayKit.svg?label=Maven%20Central)](https://central.sonatype.com/search?q=g:tw.com.ecpay%20%20a:ECPayPaymentGatewayKit)
 
 
@@ -69,6 +70,55 @@ buildscript {
     }
 }
 ````
+`AndroidManifest.xml`檔案接收callback資料activity加入intent-filter設定
+
+- TWQR：`ecpay-{MerchantID}-{AppIdentifier}://twqr` 或 `ecpay-{MerchantID}://twqr`
+- 綠界Pay：`ecpay-{MerchantID}-{AppIdentifier}://ecpay` 或 `ecpay-{MerchantID}://ecpay`
+
+```xml
+<application
+    android:allowBackup="false"
+    android:icon="@mipmap/ic_launcher"
+    android:label="@string/pg_sdk_app_name"
+    android:networkSecurityConfig="@xml/network_security_config"
+    android:roundIcon="@mipmap/ic_launcher_round"
+    android:supportsRtl="true"
+    android:theme="@style/AppTheme">
+
+    <activity
+        android:name=".main.view.MainActivity"
+        android:configChanges="screenSize|smallestScreenSize|orientation|screenLayout|fontScale|density|uiMode"
+        android:exported="true"
+        android:launchMode="singleTop"
+        android:label="@string/pg_sdk_app_name">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+        <intent-filter>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.DEFAULT" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data
+                android:host="twqr"
+                android:scheme="ecpay-2000132-123" />
+        </intent-filter>
+
+        <intent-filter>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.DEFAULT" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data
+                android:host="ecpay"
+                android:scheme="ecpay-2000132-123" />
+        </intent-filter>
+    </activity>
+</application>
+```
+
+
+
 ## Usage
 
 ### Import

@@ -55,7 +55,7 @@ dependencies {
     implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
 
     // ECPay Payment SDK
-    implementation 'tw.com.ecpay:ECPayPaymentGatewayKit:1.11.0'
+    implementation 'tw.com.ecpay:ECPayPaymentGatewayKit:1.12.0'
 }
 
 ````
@@ -100,6 +100,9 @@ onCreateView
 
 產生 ActivityResult 接收
 
+<details open>
+<summary><b>Java</b></summary>
+
 ````java
 private ActivityResultLauncher<Intent> activityResultLauncher;
 
@@ -111,7 +114,13 @@ activityResultLauncher = mFragment.registerForActivityResult(new ActivityResultC
     }
 });
 ````
+
+</details>
+
 呼叫 createPayment
+
+<details open>
+<summary><b>Java</b></summary>
 
 ```java
 PaymentkitManager.createPayment(mActivity,
@@ -122,7 +131,12 @@ PaymentkitManager.createPayment(mActivity,
         activityResultLauncher);
 ```
 
+</details>
+
 createPaymentResult
+
+<details open>
+<summary><b>Java</b></summary>
 
 ````java
 private void createPaymentResult(int resultCode, Intent data) {
@@ -412,22 +426,31 @@ private void createPaymentResult(int resultCode, Intent data) {
     });
 }
 ````
+
+</details>
 - ### setTitleBarBackgroundColor 
 
 設定titlebar背景顏色功能
+<details open>
+<summary><b>Java</b></summary>
 
 ```java
 PaymentkitManager.setTitleBarBackgroundColor(mActivity, mModel.titleBarBackgroundColor.get());
 ```
 
+</details>
 - ### setOrientation
 
 設定設定畫面方向
 
-```
+<details open>
+<summary><b>Java</b></summary>
+
+```java
 PaymentkitManager.setOrientation(mActivity, position);
 ```
 
+</details>
 #### callback 狀態
 
 ````

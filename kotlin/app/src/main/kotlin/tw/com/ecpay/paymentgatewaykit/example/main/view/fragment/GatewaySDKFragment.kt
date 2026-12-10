@@ -18,7 +18,7 @@ class GatewaySDKFragment : Fragment() {
 
     companion object {
 
-        val FragmentTagName: String = GatewaySDKFragment::class.java.name
+        val FRAGMENT_TAG_NAME: String = GatewaySDKFragment::class.java.name
 
         fun newInstance(): GatewaySDKFragment {
             return GatewaySDKFragment()

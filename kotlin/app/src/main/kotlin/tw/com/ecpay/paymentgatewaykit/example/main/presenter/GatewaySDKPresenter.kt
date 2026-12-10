@@ -46,7 +46,7 @@ class GatewaySDKPresenter(
         val typeStr = "stage"
 
         mModel.description.set(
-            "${mActivity.getString(R.string.app_name)} $typeStr"
+            "${mActivity.getString(R.string.pg_sdk_app_name)} $typeStr"
         )
         mModel.sdkVersion.set(PaymentkitManager.getPaymentgatewaykitVersion())
 

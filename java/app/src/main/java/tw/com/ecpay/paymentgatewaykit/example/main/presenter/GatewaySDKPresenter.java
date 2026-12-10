@@ -64,7 +64,7 @@ public class GatewaySDKPresenter {
         ServerType serverType = ServerType.Stage;
         String typeStr = "stage";
 
-        mModel.description.set(mActivity.getString(R.string.app_name) + " " + typeStr);
+        mModel.description.set(mActivity.getString(R.string.pg_sdk_app_name) + " " + typeStr);
         mModel.sdkVersion.set(PaymentkitManager.getPaymentgatewaykitVersion());
 
         sdkInit(serverType);

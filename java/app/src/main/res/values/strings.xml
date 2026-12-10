@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">ECPayPaymentGatewayKit</string>
+    <string name="pg_sdk_app_name">ECPayPaymentGatewayKit</string>
+    <string name="ecpay_payment_scheme">ecpay-2000132-123-stage</string>
 </resources>

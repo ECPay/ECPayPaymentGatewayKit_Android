@@ -428,6 +428,8 @@ private void createPaymentResult(int resultCode, Intent data) {
 ````
 
 </details>
+
+
 - ### setTitleBarBackgroundColor 
 
 設定titlebar背景顏色功能
@@ -439,6 +441,8 @@ PaymentkitManager.setTitleBarBackgroundColor(mActivity, mModel.titleBarBackgroun
 ```
 
 </details>
+
+
 - ### setOrientation
 
 設定設定畫面方向
@@ -451,6 +455,8 @@ PaymentkitManager.setOrientation(mActivity, position);
 ```
 
 </details>
+
+
 #### callback 狀態
 
 ````
